@@ -1,13 +1,3 @@
-print("TASK2")
-student_name = "Danyal"     #string   
-file_countt = 20              #int    
-average_size_in_MBs = 50.0     #float  
-backup_required = True         #bool 
-print(student_name)
-print(file_countt)
-print(average_size_in_MBs)
-print(backup_required)
-
 print("TASK3")
 name = input("enter your name: ")
 print("Welcome, ", name)
