@@ -1,12 +1,3 @@
-print("TASK1")
-print("welcome to CS-117 python lab")
-print("programs follow precise instructions")
-number_of_files = int(input("enter the number of files: "))
-average_size_in_MB = float(input("enter the average size of files (in MBs) : "))
-total_MB = number_of_files * average_size_in_MB
-print("The size of all files in MBs is: ", total_MB)
-print("The size of all files in GBs is: ", total_MB / 1024)
-
 print("TASK2")
 student_name = "Danyal"     #string   
 file_countt = 20              #int    
